@@ -40,9 +40,9 @@ it properly.
 
 ```kotlin
 fun main() = runApp("demo") {
-	attach(YourExtension) {
-		// ...
-	}
+   attach(YourExtension) {
+      // ...
+   }
 }
 ```
 
@@ -51,36 +51,37 @@ JET. Let's try out the JavaCord extension, to create our own Discord-Bot!
 
 ```kotlin
 fun main() = runApp("demo") {
-	attach(DiscordBotExtension) {
+   attach(DiscordBotExtension) {
 
-		credentials {
-			token = "your-token"
-                }
+      credentials {
+         token = "your-token"
+         }
 
-		appearance {
+      appearance {
 
-			displayName = "JavaCord-Bot"
-			status = ONLINE
+         displayName = "JavaCord-Bot"
+         status = ONLINE
 
-			activity {
-				name = "JET-JavaCord"
-				activityType = STREAMING
-				streamingUrl = url("https://www.youtube.com/watch?v=ow5kdhDa_pk")
-			}
+         activity {
+            name = "JET-JavaCord"
+            activityType = STREAMING
+            streamingUrl = url("https://www.youtube.com/watch?v=ow5kdhDa_pk")
+         }
 
-		}
+      }
 
-		preProcess { println("PreProcess") }
+      preProcess { println("PreProcess") }
 
-		preSetup { println("PreSetup") }
+      preSetup { println("PreSetup") }
 
-		preLogin { println("PreLogin") }
+      preLogin { println("PreLogin") }
 
-		postLogin { println("PostLogin") }
+      postLogin { println("PostLogin") }
 
-		postProcess { println("PostProcess") }
+      postProcess { println("PostProcess") }
 
-	}
+   }
+
 }
 ```
 
