@@ -1,3 +1,3 @@
-Welcome to the JET wiki, here you can find, learn and see stuff, that can help to create and improve your project!
+Welcome to the JET Wiki,
 
-###### Work in progress!
+- [Start your first app](https://github.com/TheFruxz/JET/wiki/Your-first-app)
