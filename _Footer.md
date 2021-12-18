@@ -1,3 +1,1 @@
-
-***
-[Start your first app](https://github.com/TheFruxz/JET/wiki/Your-first-app)
+[Start your first app](https://github.com/TheFruxz/JET/wiki/Your-first-app) - more coming soon...
