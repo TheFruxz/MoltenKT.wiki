@@ -55,7 +55,7 @@ fun main() = runApp("demo") {
 
       credentials {
          token = "your-token"
-         }
+      }
 
       appearance {
 
